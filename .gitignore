@@ -1,0 +1,8 @@
+# ffmpeg tải tạm (105 MB) — vượt giới hạn 100 MB của GitHub
+_tmp/
+__pycache__/
+*.pyc
+
+Thumbs.db
+desktop.ini
+.DS_Store
